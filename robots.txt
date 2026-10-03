@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://p-1e141f958c.beuff.cn/sitemap.xml
